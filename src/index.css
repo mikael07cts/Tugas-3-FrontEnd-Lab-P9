@@ -1,0 +1,47 @@
+:root {
+  --hijau-tua: #2a5254;
+  --latar: #eff4f6;
+  --teks: #1b2a2c;
+  --teks-redup: #5b6f72;
+  --garis: #d9e2e5;
+  --abu-foto: #e1eaec;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--teks);
+  background: #dfe7ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
